@@ -1,0 +1,45 @@
+Tuyệt vời! Dưới đây là ví dụ về file "inputBai2.txt" và "outputBai3.txt" với thông tin của các tuyển thủ Liên Minh Huyền Thoại, mỗi thông tin được ghi sát đầu dòng:
+
+Ví dụ về file "inputBai2.txt":
+
+8
+Faker
+27
+Mid
+T1
+Korea
+Caps
+24
+Mid
+G2 Esports
+Denmark
+Ruler
+25
+ADC
+JD Gaming
+Korea
+Kiaya
+23
+Top
+GAM Esports
+Vietnam
+Levi
+26
+Jungle
+GAM Esports
+Vietnam
+BrokenBlade
+24
+Top
+G2 Esports
+Turkey
+Chovy
+22
+Mid
+Gen.G
+Korea
+Humanoid
+25
+Mid
+Fnatic
+Czech Republic

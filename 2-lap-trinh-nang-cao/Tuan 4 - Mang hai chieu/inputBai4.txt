@@ -1,0 +1,11 @@
+10
+Nguyen Van Anh 8.5 7.0 9.0
+Pham Thi Diem Quynh 7.0 8.0 6.5
+Le Hoang Minh 9.0 9.5 8.8
+Tran Thi Ngoc Ha 8.0 7.5 8.5
+Hoang Duc Duy 7.5 8.5 9.0
+Vu Minh Tuan 8.8 9.2 7.8
+Do Thi Thu Hien 7.9 8.2 9.1
+Bui Xuan Tung 9.2 8.7 8.3
+Ly Thanh Binh 8.3 9.0 7.6
+Dang Ngoc Mai 7.6 8.8 8.4
